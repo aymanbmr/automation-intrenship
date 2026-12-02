@@ -10,3 +10,6 @@ templates/corporate.txt
 __pycache__/
 *.pyc
 .venv/
+
+# Each user keeps their own log of who they emailed
+sent_log.csv
