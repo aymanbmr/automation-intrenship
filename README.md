@@ -10,8 +10,8 @@ Sends personalised internship applications (with your CV attached) from your Gma
 4. Put your CV PDF in this folder and set `CV_FILE` in `.env` to its name.
 5. Copy `templates/tech.example.txt` → `templates/tech.txt` and `templates/corporate.example.txt` →
    `templates/corporate.txt`, then adjust them to your words.
-6. Contact lists (`data/`, `contacts.csv`) and `sent_log.csv` are not in the repository (personal data):
-   put your own CSVs in `data/` and run `python clean_contacts.py`.
+6. To use your own contacts, replace the CSVs in `data/` and run `python clean_contacts.py`
+   (and delete `sent_log.csv` to start a fresh log).
 
 ## Use
 ```bash
