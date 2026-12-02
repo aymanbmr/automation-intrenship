@@ -1,0 +1,307 @@
+tier,company,email,city,sector,source,reject_reason
+,ICC MAROC SERVICES,d.ballacha@iccmaroc.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,"APEBI - Fédération des Technologies de l'Information, des Télécommunications et de l'Offshoring",apebi@apebi.org.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Maroc Numeric Fund.,contact@mitccapital.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,AL AKHAWAYN UNIVERSITY,m.elhassouni@aui.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Réseau Entreprendre Maroc,ebroumm@reseau-entreprendre.org,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Happy Ventures,contact@happyventures.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Association Enactus Morocco,morocco@enactus.org,Rabat,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,La startup station,mehdi@screendy.com,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Orange StartOn,hamza.elhamdani@orange.com,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,TENORS COMPETENCES,imademabrouki@gmail.com,Agadir,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,CEED MOROCCO,skenbour@ceed-morocco.org,Tanger,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,NEXT CONSULTING,atid@nextconsulting.org,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Club Des Dirigeants,contact@cdd.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,1337,bouthir@ocpgroup.ma,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,MCISE,moroccancise@gmail.com,Rabat,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,ASSOCIATION TIBU AFRICA,contact@tibu.ma,Agadir,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Caisse de Dépôt et de Gestion,cdg@cdg.ma,Tanger,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,FONDATION MAROCAINE DE L'EDUCATION POUR L'EMPLOI,l.elamrani@efemaroc.org,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+1,PIXELFORGE,support@clackysolutions.com,Agadir,DEVELOPPEMENT INFORMATIQUE,technopark,department that won't handle CVs
+,JADARA FOUNDATION,partenariat@jadara.foundation,Agadir,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,Coalition Marocaine pour l’Eau « COALMA »,houriatazisadeq@gmail.com,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,ASK IMPACT,askimpact.expertise@gmail.com,Rabat,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+1,SHOPYADS AGENCY,support@shopyads-agency.com,Agadir,DEVELOPPEMENT INFORMATIQUE;MARKETING DIGITAL,technopark,department that won't handle CVs
+1,SHOPYADS AGENCY,your@email.com,Agadir,DEVELOPPEMENT INFORMATIQUE;MARKETING DIGITAL,technopark,placeholder address
+,RAI &CO,contact@rai-andco.com,Rabat,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,CENTRE INTERNATIONAL DE RECHERCHE ET DE RENFORCEMENT DE CAPACITES,centre.ci2rc@gmail.com,Essaouira,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+,PNP LLC,m.zemmourine@pnptc.com,Casablanca,ACCOMPAGNEMENT,technopark,"incubator/association, not an employer"
+2,GORIDETRANSFERS,support@goridetransfers.com,Agadir,E-TOURISME,technopark,department that won't handle CVs
+3,PETROLES DU MAGHREB,webmaster@petrom.ma,,,big_companies (charika/palmares),department that won't handle CVs
+2,DISWAY,matel@matelpcmarket.ma,,,big_companies (charika/palmares),address belongs to another company (listed as DISWAY)
+3,BARID AL MAGHREB,commexterne@poste.ma,,,big_companies (charika/palmares),department that won't handle CVs
+2,HIGHTECH PAYMENT SYSTEMS,mail@hps.ma,,,big_companies (charika/palmares),same company as HPS (careers@hps-worldwide.com kept)
+3,SOCIETE MAROCAINE DE TRAVAIL TEMPORAIRE,marketing@manpower-maroc.com,,,big_companies (charika/palmares),department that won't handle CVs
+3,ORIFLAME MAROC,serviceclientele@oriflame.ma,,,big_companies (charika/palmares),department that won't handle CVs
+2,INTELCIA MAROC INSHORE,atento@atento.ma,,,big_companies (charika/palmares),address belongs to another company (listed as INTELCIA)
+3,SALBI,sociétésalbi123@gmail.com,,,big_companies (charika/palmares),invalid address
+2,WESTCON AFRICA MOROCCO,iamour@afina-sys.co,,,big_companies (charika/palmares),address belongs to another company (listed as WESTCON)
+3,TOUAX MAROC,www.touax.ma,,,big_companies (charika/palmares),invalid address
+2,MICROSOFT MAROC,msnafweb@microsoft.com,,,big_companies (charika/palmares),"website inbox, not HR (listed as MICROSOFT MAROC)"
+3,PARFUM CONDITIONNEMENT DESIGN,info@pcdesign,,,big_companies (charika/palmares),invalid address
+3,LA VOIE EXPRESS 2,client@lavoieexpress.ma,,,big_companies (charika/palmares),department that won't handle CVs
+2,SAFRAN ENGINEERING SERVICES MAROC,recrutement2@safran_engineering.com,,,big_companies (charika/palmares),invalid address
+2,OCP SOLUTIONS,contact@smesi.com,,,big_companies (charika/palmares),address belongs to another company (listed as OCP SOLUTIONS)
+,avito.ma,exemple@domaine.com,,,morocco_tech,not the company's own domain (distributor/other org)
+2,Cash Plus,crc@cashplus.ma,,,morocco_tech,department that won't handle CVs
+2,Chronopost Maroc,facturation@chronopost.ma,,,morocco_tech,department that won't handle CVs
+2,Chronopost Maroc,recouvrement@chronopost.ma,,,morocco_tech,department that won't handle CVs
+2,Chronopost Maroc,s-client@chronopost.ma,,,morocco_tech,department that won't handle CVs
+2,Chronopost Maroc,transit@chronopost.ma,,,morocco_tech,department that won't handle CVs
+,EdgyBrain,nom@exemple.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,emsi.ma,info.casa@emsi.ma,,,morocco_tech,"school, not an employer"
+,emsi.ma,info.fes@emsi.ma,,,morocco_tech,"school, not an employer"
+,emsi.ma,info.marrakesh@emsi.ma,,,morocco_tech,"school, not an employer"
+,emsi.ma,info.rabat@emsi.ma,,,morocco_tech,"school, not an employer"
+,emsi.ma,info.tanger@emsi.ma,,,morocco_tech,"school, not an employer"
+2,HPS,invest@hps-worldwide.com,,,morocco_tech,department that won't handle CVs
+,HPS,khevin.seebah@icps.mu,,,morocco_tech,not the company's own domain (distributor/other org)
+2,HPS,press@hps-worldwide.com,,,morocco_tech,department that won't handle CVs
+,Huawei,apsupport@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,aptac@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,asker@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,avnet.israel@avnet.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,aylesbury@avnet.eu,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,barcelona@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,berlin@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,bilbao@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,bolton@avnet.eu,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,bond.ir@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,breda@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,bucuresti@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,budapest@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,businesservices@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,callcenter.mexico@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,callleft.mexico@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,cis-support@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,cissupport@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,corporate.comms@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,d_caracinha@sagitron.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,dpapsupport@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,dpmeasupport@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,e-support.kr@ms.huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,egypttac_support@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,eu_inverter_support@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,eusupport@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,firenze@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,g.colombo@consystem.it,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,gent@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,hamburg@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,helsinki@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,herlev@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,herne@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,huawei@braemacca.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,huawei@scanti.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,hwi_callcenter@funzin.co.kr,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,info.fusionsolar.au@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,inverter_japan@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,istanbul@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,japan_esc@ms.huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,john.faucher@novotech.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,jtac@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,katowice@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,koreainverter@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,la_inverter_support@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,ljubljana@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,lsinki@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,lyon@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,m2m@embeddedworks.net,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,m2m_europe@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,m2msales.europe@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,m2msaleschina@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,m2msalesusa@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,madrid@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,maidenhead@avnet.eu,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,milano@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,modena@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,moscow@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,muenchen@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,nratinaud@eurocomposant.fr,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,padova@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,paris@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,peter.johannesson@techship.se,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,peter.laing@novotech.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,pherlev@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,porto@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,praha@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,r_piteira@sagitron.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,rennes@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,roma@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,rothrist@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,sales@avnet.co.za,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,sales@m2mgermany.de,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,sales@mc-technologies.net,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,sales@paoli.cz,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,solarservice@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,solarsupportjp@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,stevenage@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,stockholm@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,stpetersburg@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,stuttgart@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,support@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,support_e@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,tac.usa@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,tac_support@huawei.com,,,morocco_tech,foreign subsidiary / support inbox
+,Huawei,torino@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,toulouse@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,warszawa@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,wien@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,Huawei,wiesbaden@silica.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,ibm.com,6557@il.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,cc@tr.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,cok@pl.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,control-center-pk@ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,croatia.control.center@hr.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,gsc@at.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,ibm.luxembourg.sarl@be.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,ibm@ee.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,ibm_customer_support_bulgaria@bg.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,ibmdiro@ch.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,ibmenquire@ie.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,ibmoffice@rs.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,info.finland@ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,info@hr.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,info@ro.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,info@si.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,infodenmark@ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,infolt@lt.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,infolv@lv.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,infonorway@ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,infosweden@ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,lopezordonez@es.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,menarrc@eg.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,romania.hardware@ro.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,rossoft@ro.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,servis@cz.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,servlt@lt.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,spoc@lv.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,support@mibbint.com,,,morocco_tech,not the company's own domain (distributor/other org)
+,ibm.com,support@rs.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,szerviz@hu.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,ibm.com,tss@eg.ibm.com,,,morocco_tech,foreign subsidiary / support inbox
+,Kamioun,support@plama.com,,,morocco_tech,not the company's own domain (distributor/other org)
+2,Mubawab,content@mubawab.com,,,morocco_tech,department that won't handle CVs
+,Mubawab,crc@muabawab.com,,,morocco_tech,not the company's own domain (distributor/other org)
+2,Mubawab,droits@mubawab.com,,,morocco_tech,department that won't handle CVs
+2,Mubawab,marketing@mubawab.com,,,morocco_tech,department that won't handle CVs
+2,ORA Technologies,marketing@ora.ma,,,morocco_tech,department that won't handle CVs
+2,Outsourcia,dpo@outsourcia-group.com,,,morocco_tech,department that won't handle CVs
+2,SoftGroup,diamantine@softgroup.ma,,,morocco_tech,same company as SOFT (soft@softgroup.ma kept)
+,taillis.com,c.agglo@vitrecommunaute.org,,,morocco_tech,not the company's own domain (distributor/other org)
+,taillis.com,emploi.ille-vilaine@famillesrurales.org,,,morocco_tech,not the company's own domain (distributor/other org)
+,taillis.com,mairie@taillis.fr,,,morocco_tech,"French town hall, not a Moroccan company"
+,uir.ac.ma,contact@uir.ac.ma,,,morocco_tech,"school, not an employer"
+,JENNAH Mansour,mansour.jennah@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,KARIYES Adil,kariyes@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Chifaoui Anass,anass.chifaoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,AATIF Achraf,achraf.aatif@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,LOUIZAT Ayoub,ayoub.louizat@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ARROUB Youssef,y.arroub@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,NASSIRI Aziz,nassiri@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL AMRAOUI Marouane,m.elamraoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ELBAGARI ZAKARIA,zakaria.elbagari@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ARJI Mohamed,mohamed.arji@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ABBASSI Adil,a.abbassi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ELWAARABI Abdessamad,a.elwaarabi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BENCHIHEB Fahd,benchiheb@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BIJEDDI Nour Eddine,n.bijeddi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MOUTAWAKIL Zakaria,zakaria.moutawakil@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL ASLA Hassan,h.elasla@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ES- SMAOUI Youssef,y.essmaoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ATYQ Mohamed,m.atyq@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BOULZOUGUI Salaheddine,boulzougui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ZHAR Hicham,hicham.zhar@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ABARGHAZ Lahcen,abarghaz@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,RABIAI Noureddine,rabiai@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BENALLOUN El Amine,e.benalloun@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,IHSSANE Hassane,ihssane@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,el krimi marouane,marouane.elkrimi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,CHAABI Azeddine,azeddine.chaabi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL QACIMI Nour El Yakine,nelyakine.elqacimi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,DAOUI Hicham,h.daoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,AMRI Naaima,n.amri@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,CHACHDI Ghita,g.chachdi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL OMARI Ilham,i.elomari@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,LEBBAR Nacira,n.lebbar@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MANAR Sliman,manar@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,JEBBOURI Hind,hind.jebbouri@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL ADRAOUI Amine,amine.eladraoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,AMMAR Bouchaib,bouchaib.ammar@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,CHARIF Abdelghani,abdelghani.charif@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,JAMAL Boumadiane,jamal.boumedien@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MOUDALI Noaman,moudali@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BELMAMOUN MY Ahmed,belmamoun@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL HAJI Khalid,khalid.elhaji@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL YOUNANI Abderrahim,a.elyounani@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,YACINI Fouad,yacini@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MESKINI Zouhair,z.meskini@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,GOTAR Abdelmajid,a.gotar@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ETTAQI JAOUAD,j.ettaqi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ETTAHIRI Aziz,a.ettahiri@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,DLIAA Khalid,k.dliaa@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MAMMAD Zakaria,z.mammad@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,IHECH Mohamed,m.ihech@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,AIT LAHBIB Faical,faical.aitlahbib@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,LOUARAK Omar,omar.louarak@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ABOUS Adel,abous@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,LAGHZIOUI Yassine,y.laghzioui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,DOUCH Rajaa,r.douch@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BELMEKKI Lamyaa,l.belmekki@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,SOULAMI Adil,a.soulami@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MHANDI Aziz,aziz.mhandi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,LAHIANI Fatima Zohra,f.lahiani@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL QADIM Halima,h.elqadim@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,HACHKI Nadia,n.hachki@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,CHELLAOUI Sara,sara.chellaoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Akram.benabbou@valyans.com,akram.benabbou@valyans.com,,,ocp_employees,individual employee (send manually if you have a reason)
+,DRIOUCH Hajar,hajar.driouch@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,RAISS EL FENNI Mohammed,mohammed.raisselfenni@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,BELHABCHIA Saloua,s.belhabchia@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,HABI Zakaria El Mehdi,zakariaelmehdi.habi@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,MALAL Zakariae,zakariae.malal@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Nouha Berrada,nouha.berrada@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,CHERKAOUI Ahmed Abdelmouneim,abdelmouneim.cherkaoui@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Mohammed DAMIRI,mohammed.damiri@innovx.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Narjiss ELGUETTIOUI,narjiss.elguettioui@innovx.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Rabie AL ATLASSI,rabie.alatlassi@innovx.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Thérèse DETTWILLER,therese.dettwiller@innovx.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL BASRI Saida,saida.elbasri@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Zakaria EL MOUJAHID,zakaria.elmoujahid@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Yassine BENBAKHTA,yassine.benbakhta@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Lamia HANAFI,lamia.hanafi@um6p.fr,,,ocp_employees,individual employee (send manually if you have a reason)
+,BRICHA Salma,s.bricha@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Hamid BOUCHIKHI,hamid.bouchikhi@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ARIOUK Hicham,ariouk@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ET-TOUALY Abdellah,abdellah.et-toualy@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,EL ANSARI Iliass,i.elansari@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,El Mahdi LAKHDISSI,elmahdi.lakhdissi@innovx.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,ghizlane@stfu.pro,ghizlane@stfu.pro,,,ocp_employees,individual employee (send manually if you have a reason)
+,Abdelali BOUKACHABINE,abdelali.boukachabine@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Abdelhaq AMMANI,abdelhaq.ammani@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,rbenchhiba@digitaltrust.ma,rbenchhiba@digitaltrust.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Kaoutar ELOUZI,kaoutar.elouzi@um6p.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Othman.Bachiri@valyans.com,othman.bachiri@valyans.com,,,ocp_employees,individual employee (send manually if you have a reason)
+,Hamza.Fassi@valyans.com,hamza.fassi@valyans.com,,,ocp_employees,individual employee (send manually if you have a reason)
+,Mohssine.Touzani@valyans.com,mohssine.touzani@valyans.com,,,ocp_employees,individual employee (send manually if you have a reason)
+,Ali HMEID,ali.hmeid@innovx.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,Mehdi.alj@innolia.ma,mehdi.alj@innolia.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+,marwan@stationf.co,marwan@stationf.co,,,ocp_employees,individual employee (send manually if you have a reason)
+,Redouane@reenbow.ai,redouane@reenbow.ai,,,ocp_employees,individual employee (send manually if you have a reason)
+,BENSLIMANE ANDALOUSSI Sofia,sofia.benslimane@ocpgroup.ma,,,ocp_employees,individual employee (send manually if you have a reason)
+1,FGM,jobs@fgm.ma,,,morocco_tech,company already has a better address
+2,Chari,info@chari.com,,,morocco_tech,company already has a better address
+2,Chronopost Maroc,commercial@chronopost.ma,,,morocco_tech,company already has a better address
+2,FGM,contact@fgm.ma,,,morocco_tech,company already has a better address
+2,HPS,abdeslam.alaoui@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,HPS,adil.nadifi@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,HPS,karsten.kemna@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,HPS,nabil.ibenbrahim@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,HPS,nacer.amraoui@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,HPS,sales@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,HPS,sebastien.slim@hps-worldwide.com,,,morocco_tech,company already has a better address
+2,Huawei,talent@huawei.com,,,morocco_tech,company already has a better address
+2,Involys,contact@involys.com,,,morocco_tech,company already has a better address
+2,Mubawab,info@mubawab.com,,,morocco_tech,company already has a better address
+2,ORA Technologies,join@ora.ma,,,morocco_tech,company already has a better address
+2,SoftGroup,immo.contact@softgroup.ma,,,morocco_tech,company already has a better address
+2,SoftGroup,simtis@softgroup.ma,,,morocco_tech,company already has a better address

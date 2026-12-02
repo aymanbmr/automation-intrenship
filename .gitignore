@@ -1,12 +1,6 @@
 # Secrets: Gmail App Password
 .env
 
-# Personal data: never publish scraped contact lists or who was emailed
-data/
-contacts.csv
-contacts_rejected.csv
-sent_log.csv
-
 # CV and real email templates (contain phone number); see templates/*.example.txt
 *.pdf
 templates/tech.txt
