@@ -1,0 +1,14 @@
+Subject: Candidature stage PFE développeur Full-Stack – janvier 2027
+
+Bonjour,
+
+Élève ingénieur en 5e année de génie informatique à l'EHEI Oujda, je recherche un stage PFE de 4 à 6 mois à partir du 25 janvier 2027 et serais ravi de le réaliser chez {company}.
+
+Développeur full-stack (React, NestJS, Spring Boot, ASP.NET Core), j'ai notamment mis en production une application de caisse pour un café (Docker, VPS), développé des plateformes de réservation en freelance pour Itqan Systems, et participé à une plateforme en microservices avec Kafka et des fonctionnalités d'IA.
+
+Mon CV est en pièce jointe. Je serais heureux d'échanger avec vous.
+
+Cordialement,
+Ayman Bouamar
++212 6 XX XX XX XX
+github.com/aymanbmr | linkedin.com/in/ayman-bouamar-29309820b

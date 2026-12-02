@@ -1,0 +1,14 @@
+Subject: Candidature stage PFE – ingénieur informatique – janvier 2027
+
+Bonjour,
+
+Élève ingénieur en 5e année de génie informatique à l'EHEI Oujda, je recherche un stage PFE de 4 à 6 mois à partir du 25 janvier 2027 au sein de votre service informatique ou digitalisation chez {company}.
+
+Développeur full-stack (React, NestJS, Spring Boot, ASP.NET Core), j'ai notamment mis en production une application de gestion pour un café (caisse, stock, personnel) et développé des plateformes web en freelance. Je peux contribuer à vos outils internes, tableaux de bord ou à l'automatisation de vos processus.
+
+Mon CV est en pièce jointe. Pourriez-vous transmettre ma candidature au service concerné ? Merci par avance.
+
+Cordialement,
+Ayman Bouamar
++212 6 XX XX XX XX
+github.com/aymanbmr | linkedin.com/in/ayman-bouamar-29309820b
